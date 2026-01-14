@@ -1,0 +1,2412 @@
+{
+  "manifestVersion": "3.2",
+  "proxies": [
+    {
+      "address": "0xC95c6f2116b4fa762CfA1e1Ea7F8411dd9b4d5a2",
+      "txHash": "0x2af3b48049596a7370ef59851a6abf93022738c41d70b935fe97fb78a248ea79",
+      "kind": "uups"
+    },
+    {
+      "address": "0x82f4993f6C6a66166Ca11Cf1B9e16DDCfc2F8fE8",
+      "txHash": "0x66d42652b11ff6a5ab18d05aa256e486352f003f0d28c8d012339a8eb32f2f24",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2a9373dA12f180F758A4998a34c8C0909B60fD3F",
+      "txHash": "0x805fbeede8edc4466835286d01a6d8d18d820dac27771be70231621320ffa60f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x83fd974414359374aa7f2A923b13e84A16e60f58",
+      "txHash": "0x22fba38d8f6eae2cccc060fab156cb3d473952ab4a3d0f169f487706a34dc1d6",
+      "kind": "uups"
+    },
+    {
+      "address": "0x53ACcE74CE1e470444519344C3f17Bc6F32EAe71",
+      "txHash": "0xfad00f708f7d58b9c6039e09216db5bcac823714f5cc55b6b334a8a3fcc7ca1b",
+      "kind": "uups"
+    },
+    {
+      "address": "0x30cF37a42796A1839Fc9a73347D713d7279DD9a8",
+      "txHash": "0x1d99d1191b925b4f4b07aa75f7802657513077f56d4a2fc9f4b741be6ed4cbd4",
+      "kind": "uups"
+    },
+    {
+      "address": "0x1CC37032f772fABb55e38E148c59cF9D8Cbd6CDc",
+      "txHash": "0x1a055f18bb3f9f6a2363833550e05bab861ba19ff8068ad221731a67d5628bf6",
+      "kind": "uups"
+    },
+    {
+      "address": "0x48C1F6C04d632A8A9c71C59cE6e6751cfB6ccc5E",
+      "txHash": "0xbaf26d746fb06ad0d295f326263e42b52dd77ca21b1cb6808496fd014aa4d73d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x97c6B18707A267256d52226c842a1087B19458E5",
+      "txHash": "0xca20b9cc6287fdd7cbc23d062488f12c6a221c897de01d646d7998e207799572",
+      "kind": "uups"
+    },
+    {
+      "address": "0x8c61Dba5B1585d0e3560E01A20e63128B806f01B",
+      "txHash": "0xc3ccd38a0a89b7b07661160025bc8447df4d8f59ac454b852ed5b4a281527b81",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2b5B78533F27f2294cD9d04c3B1A64F9EEeC8778",
+      "txHash": "0x00df6b890daa44147cfa5b687664cad7371ea87bbc93614983fad6efcc654edf",
+      "kind": "uups"
+    },
+    {
+      "address": "0x3989c18d8e7d568aB0Eb240C0f41D2726A6Ef779",
+      "txHash": "0xd08bc12fee1a656fe4da4518b7a5fcd4526bd866d36441d07d649ee1fe3886f7",
+      "kind": "uups"
+    },
+    {
+      "address": "0x815f859fBFB862F3D4Fb59F660b9505886597db0",
+      "txHash": "0x97b573b99b0c4f08656a86ccbd6b724823bdc3ece285ddba8ef987c2269d96b9",
+      "kind": "uups"
+    },
+    {
+      "address": "0x644DCa84Be7f1Ff4b47Fe3f839d94068b38dfA19",
+      "txHash": "0x9ae4c395c43bbdcbf4de47ccb50af89487c9afc6bf1f83476622b6d4b7b10f10",
+      "kind": "uups"
+    },
+    {
+      "address": "0x9Ff9c65CaDa6EB09ad488381C58Ec6fab2C9b63e",
+      "txHash": "0x9225a9746d5cf6299a79e4bddcb64306efd0e3e77441e274098c26360edfcc33",
+      "kind": "uups"
+    },
+    {
+      "address": "0x5548c06357f991d2c391349444aab3B068e189ce",
+      "txHash": "0x741a0db71627319c433095f3459d7d9db013add27835bb1cb0cac0d41e4cfc9e",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb800dBE53C2ba865930d498e91cEfA1CDcB499A7",
+      "txHash": "0x88aa7023db5f14dc9cb401bbb6643961dc320c51159927fbe457222f71e40ee7",
+      "kind": "uups"
+    },
+    {
+      "address": "0x38a3c7cB23D5e82387Cec9ed5F0edbf2E568F8dC",
+      "txHash": "0xa9d0eee27c8c33fe636e9baa4dab880b60e3405a052d04c37cf3676a61feaacf",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x7765BC24B64f6daf685213f49268b36a15918628",
+      "txHash": "0xfe854b109ad6b0d8b6246be2da8a38cff2eebe52cb4fb4356c185801c3ccbe12",
+      "kind": "uups"
+    },
+    {
+      "address": "0x4F149D0cd9B59850d847C1f59FA0F3D4BeFA4bCb",
+      "txHash": "0xc26e5d3241c133ad5f040229c48c27cdd5e2c2442468b1e69ba9199f1751233e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xd091c455AB51fa28f183caD80D72333D7364b869",
+      "txHash": "0x530fdfd1ee936ff4c3063a2146a42c2a5f4da3ee3f5478eee90f4bb3ffb059a6",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA5135AB9b8e1CBc7DDb7EEdc0Bc9E671eCe15d92",
+      "txHash": "0xbe31e7aa0a2a4e1b74cad00428445f42a4e43f9857f251ba66447117a708b040",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x76fc25376D43e468cadDC417246FE1d35d18085e",
+      "txHash": "0x5d9a0fb724615e6c347770468fc2b75628d53da4729b4fb9b9ead75cf601f2df",
+      "kind": "uups"
+    },
+    {
+      "address": "0xc9546D4ae5457adFC1Bb719553F63fB1604F6EeB",
+      "txHash": "0x26799086d964b766d78aaaae95989486611efce58e02272f1d0f2a2591803bbd",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xEbE0352F8bCc5e8de2041F5DE1a192C846af2ce1",
+      "txHash": "0x66093160ced4f227adac8cac380ae14b17b5b4ea2c351b3041f08871cdbdf471",
+      "kind": "uups"
+    },
+    {
+      "address": "0x02669A126d6BF7B8A28f9139dB0Ee147Eb3e07bf",
+      "txHash": "0x195dd6dbb3f3203452c49cc16bd9ba3ff541df2fa2a73781d50a4700699fcd37",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x87fAbE14435dA140182340b3feb9e31fd9f8235f",
+      "txHash": "0xaed3a6f9a0ca1e0a8e23ddbd78b37c0af22c4d640e4f51b8fe9bac5e9311a8b3",
+      "kind": "uups"
+    },
+    {
+      "address": "0xF09BC6ef63eDC8DF1db076693c18DC991377Ee86",
+      "txHash": "0xa940c9874e3e8c4182269316264933c1173cb780e678f11508fefd3da85727ab",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xAB3BFEEE94df19023A4Fb2074365E9DebD490332",
+      "txHash": "0x79f759df5e7712a5ff2d90af556015eed8981203be853f5b50a9e9b6fe31561f",
+      "kind": "uups"
+    },
+    {
+      "address": "0xBC3dC0bd62951539210919dA8f6C06c6E35477D2",
+      "txHash": "0xf1f7b6ad700db3a9083d9bdde8736415419ff1912cbbe466531b10da1697f270",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x461a1bDfac10E4eEA3313A0BBaA52e3FAE1f9c27",
+      "txHash": "0xd0f3a688d0ca90dab799934c665d53cb73de9ff62df69fe1e12e2847bd6c6fe1",
+      "kind": "uups"
+    },
+    {
+      "address": "0xa97547269676E74411CE525E01A6ec46e8393f4f",
+      "txHash": "0x6a71373f2cab4572a01765dcbcbad951ff36854833e80eceb80c4715edb3fb83",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xbc8072c224593cD3e04da4DB242E879472B06605",
+      "txHash": "0xf7565490e8500a2fac46617c31f9534a00dff84f00984d21fff99d862edd8c7f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x8b41EB47c1e9BB6BD715bfCd234f0267Ba02835f",
+      "txHash": "0xb50a192de0446ddef5e7531fefa276d966637cdc7f1bf7f0fb4e78f995c3f314",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xEB4D33F9fF7cc8B09AdE74768e90798B19E65002",
+      "txHash": "0x50efd31aa7b029896856bf1362b19cb2d44711a69fa253b67fdf8d8aa48a37fd",
+      "kind": "uups"
+    },
+    {
+      "address": "0xeCC881655dAD424D727Ef02502d00c2DDEAe68D0",
+      "txHash": "0x6f8c008ae522cb6940e7beef0fa7743ff5a24e0d8a067f843b896c3c48f4f7c1",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x7071F9e9188b9cd87Be264DBdc889334F6C698f6",
+      "txHash": "0x0b113ecac06cd6cd49dedb5b4ef42bc910f0cc16cf5200f8ce627a377a2f892d",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9B61E56CCd04578D07573c2DFD447Caf38b51585",
+      "txHash": "0x3b95e1398c6a48dc9c777733864c61b2f2e02d0e6141324990a698e6bcb52f8b",
+      "kind": "uups"
+    },
+    {
+      "address": "0xF5e178dbE8A972C13964F88A33F2F9C4FCEC071d",
+      "txHash": "0x03d1948b4d2bc8a273cba3fdc343163f00bdccca57a44537111f88b28b68b456",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x10560834d29BE2a9FA6cfE3Ff6152a3aBd552501",
+      "txHash": "0x08e21913801a94e57bbcd9b259d0994fccda75f0549d948beffc2d6e470d4d38",
+      "kind": "uups"
+    },
+    {
+      "address": "0x57AFC77dE2e2ed944AeE946AB9C9ca5Fb685A909",
+      "txHash": "0x2f5f2956fe8592cd7f935c568904a93cdb23618f594bedc11d1c813a97de05f3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x1eAA99435C3A4FED2Aa2DbE41063bd5A1FA74cD4",
+      "txHash": "0x60c1c630ef0a934fd184ab6be6a851f395c920ccd3a5fda386f8dc17bff1fffa",
+      "kind": "uups"
+    },
+    {
+      "address": "0xeFD7962Dd20170a4F52A152B9Ea63dd88c525cfF",
+      "txHash": "0x15a40a85ce466cb071be4454cebc44dd963746f1872a0545fc13195d2d9b06bb",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xe69E62eD6b9c2a069D4392A055c1186dF19f7679",
+      "txHash": "0x56e1025935139b3237f1d990aa3a05cecf94bc56ef701f242b1466e6fb65837f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x9d02F601f43E36b21323Adaac0CbF695AF84f3B8",
+      "txHash": "0x5f8a05cc733ccd0fcadac77a05473076c663318f4a04fc6f080aa3d952d2151f",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xcE8332578E9C78Ddd60798aFE3b7A39F069843Ed",
+      "txHash": "0xdc56191279c6dbaf79970aabec4033979555a24d244a4dba725b9759ec5dd51f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x3153F8DE1f064E2b0a2222cA2c00086e66E80713",
+      "txHash": "0x1aaba6022869f15e04e9d835cef375e355fa3b350ccc2be2be3e0992e42d1169",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xE35beb0F3dF6DD9eaA44e6A2193Df15143D33A14",
+      "txHash": "0x5231d1c711f811b989298707f50bfe74cc51b36b9d4fcaac9e973ce562bb626e",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA53a05A9D6E3f3F58711e00dCc9c9b6E27580569",
+      "txHash": "0xf06fafb19d9478d41e5476baba63a2a299f963900fb1095b5e8aa16a7ee7ab26",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xDD91A88474C8A350aB7D42Ccb3cb2235957383BD",
+      "txHash": "0xdc32d9014d49e778edd48771b8dc53dfbc8f8e75ec0152edf2a5306203e92dc8",
+      "kind": "uups"
+    },
+    {
+      "address": "0x8FB877e5f44eC0cf7bcB4bb3612CD43047b836e0",
+      "txHash": "0xd80f3b24062da79f4796cb921ddbb0183481c309217877825dc9d963a87f96aa",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x0a47b3392c76Ff2C7206A0445146e99e134f9396",
+      "txHash": "0xa11e52ddd7fea4725ebb08f5e21cdd7217eca62babdf4450f0909d3bef9bfd2f",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA4D52fF9C713e5adcA2731d8A73eBb16AcFf7f59",
+      "txHash": "0xfb407e9f2ab73dd8885f9a25bb34d8dd439ea324cde00730f73960ec6fefa6d5",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x2058100BF9E52dd43f4B2836Eff693ba8098D1Ac",
+      "txHash": "0x437c77e3d4c81469995ea5027fa745b381aaa5b689724a2495f1bf02debffe83",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb0aF8e794984e96A23dFDE2b3F09Ce8F685a67FB",
+      "txHash": "0xd64d187f4859b710c00892e431def740dd043874e80649d52830f73e21c9dafc",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9BA3d3b7250a234f5B0F69831801BabA9bA85cB6",
+      "txHash": "0x1bb0ace4853bbbb228dd1acda737bbf3556c09db6b865c95c8c979170e60afdf",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7c3d67D0266Aa11601D0F639d6aCF9C11B2B4b83",
+      "txHash": "0x91b46d69e1af47d209a8459e561444746e97d7a372bbe36fbb120b3338e4ea85",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x6dfB757AF7b9D17eCAe7A4666B2e8A85895E063B",
+      "txHash": "0x6092340f9beeb6d68c4d94e0ff032c402c0247d275ed2e5db4d626bef4337b28",
+      "kind": "uups"
+    },
+    {
+      "address": "0x446795A75630b46c61defb0cE778651b911caeFE",
+      "txHash": "0x9b3df793db7f6ff4b989984c2b4912f0227e63cfe3232134de9df36276a3dc19",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xD4F3eaea77836f36E303c182eC9FDC079344BD39",
+      "txHash": "0xe790eb3c347576424de5ae196fef0de0120a2e89b5236e215296e6354dd20292",
+      "kind": "uups"
+    },
+    {
+      "address": "0xE3DC9527E44eAbbC73F6788ceCe1B18D5Fd7B468",
+      "txHash": "0xec992aa6a4d590de2126f60860eec6a9a5a7c54c9d141f9663c8434914a94d41",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x8326283E73a82ca2491866A409c82b976bD0F01F",
+      "txHash": "0x533943a6ac75ed241a55f11c502789cf1688a7e05c734af95f572ca85bcdf442",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA3C9Ed4Fc095768eB2046EF61f3fb8A53C9dF8Fd",
+      "txHash": "0x2e3c4f60b5f8e03bb469f4acd7e672fd16568b5c432a9e792a8e27ff1b363c1b",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xE6660723168d898d16eE0033CC2A2Ea5C5a91CCC",
+      "txHash": "0xed33e1b8ff5ffdb21876add4b8cdc8b6f164ee4d602266637b9e81594dcffdf7",
+      "kind": "uups"
+    },
+    {
+      "address": "0x41495C6b53eA5298443923ad8b82FF2F84000743",
+      "txHash": "0x7335c120262c56fe55502ee7084db6acf35ddd57fdea616c23fef2c5c5720546",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xF97EB1Dd411337C294aB4660DEEDA8fabc85Ad91",
+      "txHash": "0xe241de4a702e8f6e12fa1a2618e34c49ad9f33d54b84cef110d1fb763e6eab23",
+      "kind": "uups"
+    },
+    {
+      "address": "0x8396E3B82717fa78b14C4B9432D1Ff6b3646B1f6",
+      "txHash": "0xcab5824c40048feb2bc9325858e7927681d57bcbe1b02a0a94d87fc9bb61d833",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x841a99DC6FdAbD0e9c419265187DdB4D55a50cee",
+      "txHash": "0x1f4f2bd684f1bffae425bed4d98e5c83041aefa33cf785c95a16ec20a1d6da60",
+      "kind": "uups"
+    },
+    {
+      "address": "0x8Ad86E46df38544eC0b7531DC72d722Cfdae3461",
+      "txHash": "0x174b5f80e02c46c0461935071e008580aa51cbe111de3acaa94a7db5cfe567e6",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x8832a8df9BdEF41C343e2a1B7B07898206D4f044",
+      "txHash": "0x66855c8d10965c78a9cd9213aa2701c36b6565d0e34c8b60b5e48710b40b0fd6",
+      "kind": "uups"
+    },
+    {
+      "address": "0x070977777526C45C0bB5994539b8284329C00164",
+      "txHash": "0xaaf52f8ea07d2dbd47f7ba6aa349719627a2d6acdc6c14bbc57835d298f5d2ee",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xCa47754e069ce216AdDA3767300E3D6ebc01E50a",
+      "txHash": "0x303f97499763cfdc95e1d8f43b6707ea89ba4817d029c6afe79de474c9958940",
+      "kind": "uups"
+    },
+    {
+      "address": "0x336885F3cA772F7085EF6e5A41b90606243CEb47",
+      "txHash": "0x5c50fc80c6069de647e37cd2731063f034675420cb6dacb8b2077c682a2d37eb",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x5eC4A0544Fb9428E7a128cdeCF40ACeDa63bD128",
+      "txHash": "0xfce4470528fa2616ff0d434fe2ec8ffb9022c134035594ad0ab7669fa6e0d523",
+      "kind": "uups"
+    },
+    {
+      "address": "0x163dB0Cb6DCE7F6b7Fd1E1221a88378d17723678",
+      "txHash": "0x8d579096bbc69e9ddebd8fe31f4bc7cdb78e3d1a51973bcc4bd8c4ea29ca0e88",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xfa1d3dd18Cebd3998610fe6fA8a0A6fC8861a1b8",
+      "txHash": "0x8e0bf5ff2ad845e161d4f0a986b94c09a8f2408f1bfe3e71152fa892cf36b57b",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7ba150CFA7FC42660D6C5E97d39A69E86254F9f3",
+      "txHash": "0x951d6d2132fc9fbfd9c896f5240933985b05e627b37c2f88cd12606b62ce5752",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x281691404CcC6362d9b8108c508A9Aa5E93924Ac",
+      "txHash": "0x1cc26e26a7edd73643d3ee411fc9ba246efd71895acd77c8dbcf019955e9fd54",
+      "kind": "uups"
+    },
+    {
+      "address": "0x243FF3819b74593A1b1C05d9795f1CFc01012C7b",
+      "txHash": "0x671785050a7320a94a51a775b86f076dda42f2e2c6fd6d40039b5a2c983292e6",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x047f00526d0b585a6c280b10288Cdb50c1485f55",
+      "txHash": "0x0e780631a8f844c7a5b6915a412bc3974cf2e59883a6981303283a5f00cd1139",
+      "kind": "uups"
+    },
+    {
+      "address": "0xFd129A772de3180433aE24a12Ede2da6A4418e7D",
+      "txHash": "0x372dbf7e9383cc170ce9cd06d028c1090a3585bee09ede6eafdd13d94767a4b1",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x0656cffC918229AA14E66Bd13dAd5C153c9f7374",
+      "txHash": "0xec0145b902d979516a30dae1e2e0fcc3f9d70bd28c1699eb6363ee1454788d73",
+      "kind": "uups"
+    },
+    {
+      "address": "0xe3dC6e1797512A7AF329a84e8c813c5Ba0C5d331",
+      "txHash": "0x38df1894cf6cfd085c585267e36f24e01714f50a116726173383c67519db6ff3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x101f6669Ffe71AD067231D9262EED25CA3aBf21B",
+      "txHash": "0x421e9b32267d957b424310f81a3f1141178c4356525b38934fe11b7aac4404ef",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA2a817CA5d557cE661956aC108aD435A8BE9e48c",
+      "txHash": "0x1271680f94363bdedd1e8e6c370a1eb04870bf7916a5bc2f46890147870ab988",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x050fb5b5dBfb1D36fbf4dF1C25537AC05d2e984B",
+      "txHash": "0xa8b342fa161583fff960f873dbe501e98093798daefe01382fc3226c5daffe01",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x51DAAc8FF391455BB111f62B3E327f0344d31274",
+      "txHash": "0x408ca5237698671144a3bdf4967955bb15c41ad2ecc1554a76332e126d75f574",
+      "kind": "uups"
+    },
+    {
+      "address": "0x303eE14Bef1351c89fEFF899a7d08404CF8f5929",
+      "txHash": "0x8c632b6df3bc7582e38469ac5a425d8aeb9e9381471214c6e0c35008443bf9c3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x04d7F0106bEe147751B950E544aC06Eda71E7C7E",
+      "txHash": "0x399c419772b311b41d8cb1f2e596ca55c45afd51f443d42de852716363c5895a",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xcFE325f587758afaa2979cDf9eA619b1daAD1c7b",
+      "txHash": "0x132c61dbfa90c33de1a6b91c4b40c9dde94999a700f78ae643f6558b834f38f2",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x8b5AD4fd359Dc1e46936DEa111ff44779B6B79d3",
+      "txHash": "0x4623a8a04f9b0000b1e622e09d7ced8e81cc2d538d883ad750f006ddbdfc053b",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x90CeFe02007cb19e61e61b94Af04BCD988B401Cc",
+      "txHash": "0xddff6af3b090faf60122f9567210e91ca4fe97396ba6fead5eda72a114870a2c",
+      "kind": "uups"
+    },
+    {
+      "address": "0x247362Fe8c616E9925c8c9FC772423016be87e3E",
+      "txHash": "0x3cf709ff1a631a33b83e261b0c39f4800d9c5ecaf4a6d2950251275d5d58a589",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x429079eA81520dBDdc5B4541Ce446d0FaC31c2E8",
+      "txHash": "0xd369e75b8fa61e4e72ad2d94ac14561be5d6475a9391bed7d114adaf71e5285c",
+      "kind": "uups"
+    },
+    {
+      "address": "0xF99158754F6c94D35f8738FE8e194bff519f45f2",
+      "txHash": "0xf9be3d7018302d8bf383b7dc70038656fb893a6b20ffda0ec23b7de791669cd2",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x301d24eB6A39e47a7955C67c74aAb4aA69CEC183",
+      "txHash": "0x161e8fa6a5698d460a407f63e32e903f7bc2640670e4f38734c148a537259324",
+      "kind": "uups"
+    },
+    {
+      "address": "0x66DD07669Fc17AA1586FA75F948F4AfdC88141Ce",
+      "txHash": "0xce5cee00c56ff873d9ac4f7f48b210943634e46da4093bf1eccd0679fa8ce871",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xD9Db8EE311332D731b5521a97676BB9387B70CcC",
+      "txHash": "0xe356abddaab6712fd4719da296d23deca52c7e93f29888d3fa504707a1de2cc7",
+      "kind": "uups"
+    },
+    {
+      "address": "0xD3A18d50F996Df791A56541A0b85c32B5410d395",
+      "txHash": "0x6efc2e5bed2b0e218b4597f67a41e116c2e896a4989297e4aadaf2ff59ec9523",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xcB56c503801523299D52FD5160E5Ba909Df7b357",
+      "txHash": "0x1d15feb4464e0c2b85538be184aca9f0cbe91e95ebefccf2448055611849d36b",
+      "kind": "uups"
+    },
+    {
+      "address": "0xB7325C31A461Ad14C64A66b018eEF095AEB09F97",
+      "txHash": "0x6df9362c0b3df4f216d519bde7aff6842913064e08f4038dc43ad249d748715e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x223BBC8663737399554Ea1a5d22A241028D5D507",
+      "txHash": "0x6566456f3f6ff9a0dd5c6ec527a73b3996af98c2bdb46696e360aee4cd58e139",
+      "kind": "uups"
+    },
+    {
+      "address": "0x0689C941b22fbC74CBCcC8770Ab8481aCA1bAC5f",
+      "txHash": "0x12ceeddfa362dc7a9498cc81ce0548f4c71439596630fb6d2c20b536ed9cebd3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x83f6456B19E233f2d3291419A209f000cd305C53",
+      "txHash": "0xfafcb60132223fdf6450e7c5a7c351ac16527896ef9dfd00e19aa748bae708b0",
+      "kind": "uups"
+    },
+    {
+      "address": "0x049B90639D2405F46E70DD0eb3DaCAd37884F3fD",
+      "txHash": "0x683c0cd068e7765c742d0a0e4cfaea4c48f7d001a7e22497083ec3bc0a193051",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x4ae1d93B752E8C8c3Bd2f36AE2b4d271710f3935",
+      "txHash": "0x0fc977c3be65f976828bffaa08780fce224a7b6083b60f060c704532d24762ac",
+      "kind": "uups"
+    },
+    {
+      "address": "0xa36B18ab5DCb3f9d9B3211d77BC77c17C865510F",
+      "txHash": "0x6506b1054e842c4bd2f7b8b9ce61cc7f194c6f6d3d49af455f1d863ca3c93e6a",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x2fEBBb572d0D546534dD62f45CE6f5AF942348d7",
+      "txHash": "0xdca216216cc073180226a209a25ff37bb4c65c2d23a14e35278f316ae9a1ebf9",
+      "kind": "uups"
+    },
+    {
+      "address": "0x00Ab68ef30FE1231cAC850704B09E6D8a60eA1e6",
+      "txHash": "0xa533997a9c1acb126fab9354493d366f3fc9829bfb8cdd67c484bce57b9d971b",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xA76A429Ad9e38865AbFDBA98dAD8bCBef3B376E6",
+      "txHash": "0x3c672d48557faf44604232fbdf4a1769e4088ea23dc324a4e6da3dce8794df46",
+      "kind": "uups"
+    },
+    {
+      "address": "0x61048Aacf869DD33D9ab97AffE38E20fE6d54950",
+      "txHash": "0x55a83cea72dd655c593101378715b0df9328c176244035cf6edcddd1334dc50a",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xF47cfef43884be9dFedB4eD24A70b47c0499fEfC",
+      "txHash": "0x64366b1d0751a6ba2184e73ebe74a8939bd17a37d1207ce1da50ca76cc424762",
+      "kind": "uups"
+    },
+    {
+      "address": "0xa8E5a1eB6eD69a153A475De09C45c2a3f75b6439",
+      "txHash": "0x8cff43034b37a9d76423277dcc8abfa93cb1e3a2f1e79ff9fd2ba03ca73aae14",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x7dD332Bf26217a9D94732661Bea691E81075Ee7B",
+      "txHash": "0x42d082c3f0adb041b768bc655c38cb7031e448cc3649b4117862ec8f74e01574",
+      "kind": "uups"
+    },
+    {
+      "address": "0x89Fa54169fb5Df3737A2f25E32ce33d3274A342c",
+      "txHash": "0xb78da027a554631b68ac173a8edae9fa18c18da6a409e0dcf59e2c9c4a272b16",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9276042F8f3F83Ae461bc722488b0F2eaf4A9Bd3",
+      "txHash": "0xc26e553c38a7a0b772e887f26286e406d31e4d2c1a3ac8578f0fcc4fc5363fc8",
+      "kind": "uups"
+    },
+    {
+      "address": "0x4378AEa29Fd3900bf334Eb69887160DBdC2C399A",
+      "txHash": "0x7c589074a76b228a0bcaf67c9fd7a749c1067a1a9995eda0e4244a2097fdb1d5",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xC9Fdd7693e98D2C4D97Df47C23bcf650AF60dab7",
+      "txHash": "0x62003909996ccf41e9c9c6a439357295fc927f719ccf6f614370c2b9422dc87d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x3B3E832Da3E257Fff489d817A44D9EC8bc49a24c",
+      "txHash": "0x2d894509823f1d9ba5208269a9ee4b25206b69296b651d1a742c0c4def2c31f6",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x3c8336C4Adaf98F276eCCf5e087b849b44347bed",
+      "txHash": "0x732eeded2bc3e6c82141e2d07602559af9b39f5fb0a0485f28491984604a116a",
+      "kind": "uups"
+    },
+    {
+      "address": "0x3187C888997828739065DB3E93bBCe5E6406A978",
+      "txHash": "0x330aba0dea5022c2f8c6f8f9c20b18bb863fcbbd93707738257e15ae0f2285ac",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xdEC12A6bB82F46FDDD423116D7bc1f8b4b4D7c84",
+      "txHash": "0xe525715a0c404d7ebb4012ee72682cfbd4723fcae0d32658e4ad32fcca3c78c7",
+      "kind": "uups"
+    },
+    {
+      "address": "0xdAA9190Cd762F8Ef38B1BA876D3E56912a0b6AD0",
+      "txHash": "0xbfdf23de7a08e996a7cf805a35d2e207e69d331021f47fbe0284c799b66d4603",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x185Db7F165F0727887CDC7648652D0Fba4821a26",
+      "txHash": "0x70d7beb92b5301b69aa909d4f639a8aca1f48233597ca841bdbcad6a29062a93",
+      "kind": "uups"
+    },
+    {
+      "address": "0xD7dB36cd1c4414C3885542cA01b190c565C6C39A",
+      "txHash": "0xf4a8841b27088a913609b848d8e7f5719213e23949c7ad549fb40dfe02b33127",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9c4161286792C6Ae8d197a20c34f4Cb1bA11ce37",
+      "txHash": "0x51636eebbf2f81d5c7b119fdb18154afbb95e7510f3376aa2372063023e71775",
+      "kind": "uups"
+    },
+    {
+      "address": "0xfDe25Eed60dA61f092e2CC6cd5515D93b890A1C8",
+      "txHash": "0x6592bfc451819b27280008bbe9c277c0a1505c4bc6f3127dfbda93cc163f75af",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x31EE1027d264E9fe2043AF20Db4c62502023232b",
+      "txHash": "0xc049f023e8cb13f9aaf33abb4a0660bf7916dbaca1c0dd97a50de10746220ab1",
+      "kind": "uups"
+    },
+    {
+      "address": "0xa59Bb6a4c6D7526C48A6Ef744Ba94E3B7449aD3d",
+      "txHash": "0xe565fe0f6dea77824b6dfb47ffd9cba9ca04c8a97531403bd5713dacbdbd2f37",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xa2549509b8dfb7320997Daf79062a67fD4906319",
+      "txHash": "0xedbd498738f97058a8c8f25af7681e86355b81f9ee3e57483dd021a5b48368c7",
+      "kind": "uups"
+    },
+    {
+      "address": "0x21abc31169Af55a13bCbf938Db146519eDCdb827",
+      "txHash": "0x8536d9ed75d44b5a51ab1f993580b9e5fcef6e80bcae1ff6b09e8b1f6fdba0e6",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x4A0888f5947Da26969c2F1DC680CE7c1DF256B16",
+      "txHash": "0xaebd2b704789473393462e963d1c9c4554dba47a6245ef8247dcb805eb5c2c1d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x6e61b62364dA8E3a64556be26f0c3feC64978009",
+      "txHash": "0x3afac8df2a1898a2765ee3a8d7739bec573dbced04a23a297ef9749eb136df59",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x8fBbBFddb4E6fBF7655d7b1f784448905371dA3D",
+      "txHash": "0x6a76dc111c5c56bc3c276fbe720142a66ee0c775a165139d8509797c539f0caf",
+      "kind": "uups"
+    },
+    {
+      "address": "0xa148E80B772A7B4f6b0cA646dFE88e3ec206C0b9",
+      "txHash": "0x200479c5c1f8f60d682f1601d7ea609a2aea58d27ab995143481b6d30f71e068",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x7a32ED7dfFE8e3435a375b5610B4C6cd506aE258",
+      "txHash": "0xf9350cc016d1a0c97f0a7b925c5741a57b7f92af2818f4fc954f56c9ce9f0b81",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA42b34b9A4DB766102AC395e460fF4A82657BC05",
+      "txHash": "0x6fd53f5c8e79ebd1dc3bea2fe6da7f585507a888233473529eff138c9814399d",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x05Ed34E0137E4263e7Bd3B4da2b37fE0F87F7cC3",
+      "txHash": "0x966154c1d695f9e277a0590b3603ccf4f1c0844fb12588fa4c287a0c353caaea",
+      "kind": "uups"
+    },
+    {
+      "address": "0x13B3d00bf5Ac128Cbd7c2f48eb086Bb11fb4a522",
+      "txHash": "0x9fbc897a97c1c20eeb3bbf422bfb5dbdf06bb9a92f674a62136423fbe370116e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xB0782aB55d0667dd574f151d6231c2f552C6e2e4",
+      "txHash": "0xd6bccbad7d37970fbb5c58d1ed966ee10705221735d488c9d86b3a9b0ebd01c6",
+      "kind": "uups"
+    },
+    {
+      "address": "0xbB781532b312Ac60937e3375494804F6BeCEcBE2",
+      "txHash": "0x6335ac0e8499823801669a907f9f66e8093dc624f07a81c61e178e5b11b429b0",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x40Baadb0eeA09252f32a6F2aa15a9E9D717FC5C1",
+      "txHash": "0x3a75eaf9d507947f6d5083007dead6d913aac123a6e62d8f792c3955c53f8642",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2ecA3D8331163768B36Cf5a6E7bD77eAbD028E4F",
+      "txHash": "0x4f638068756ba53066206244079c96ac42a70ceabfa15b2bc0389056db29c461",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x450E26F5357A87b205e73DeF786FcA034519116F",
+      "txHash": "0x6e750b4de5fa5e7822f275f580d4be2c11cfe907ec680356ff8ac156e3d0f24d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x68a62fc9d0d5C40717eaC55E2eBcb67C1c681F7D",
+      "txHash": "0x15c77d4b50a4c860c742fd44ff3b02ddb87103c998a9cf351978181e5de6db50",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xa6422a8DF93EE9f0ee2BC6AE9A1c2DE06b076ec2",
+      "txHash": "0x34390eeebd827629db876854ade219e9fc1f449a22099756f85b1b12be1762f5",
+      "kind": "uups"
+    },
+    {
+      "address": "0x91c51ceB6ADFc4d3E75f23CfC845cD4921c734f5",
+      "txHash": "0xa8f0de55b5e780de1edfcd21bca181a0eb4b9a821264e7e299afeba448b4fe33",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xE8dC2A76889d5826e688b6EF170fB6F5Fa267297",
+      "txHash": "0xb7d6d57e222b4edd95bc4b7ef5963baa617741cd94c41cae3b858ef191844243",
+      "kind": "uups"
+    },
+    {
+      "address": "0x5b22374dD557707A38E3189f873092A222313B08",
+      "txHash": "0x21d7dfe9a38be726c6272974736a0e820d282062aff260614cac27d4b7b53fc1",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x0280B3dD11f41943c028F9429C7C898545DC26fD",
+      "txHash": "0x084ba27da5f0b72caabad34a44199ae33780b06cf3fa88a87d12f25fe420aab8",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb051d9e902336C5AC32fbCc68e12690a2737e53A",
+      "txHash": "0xbac3fb50529f6ba70755fb36a2a0b1e27ea3f7b1464e94c61e09eb420ba3d009",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x16a457F68939606C6A581D7B6F47A1523A1ADD9F",
+      "txHash": "0x5c3a7b37e4cdbf6e65d0dc64d5cd26170c2c0a5ade87ae86758aedce3781c47f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x413eD8b523E926EFd6Ae4fb01BD9CcF4A73E456d",
+      "txHash": "0x834da7a0a18e696a17f5c864dae7a5f1616d066bd6baa120270511aae286efa1",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xc661589a89A0aacAaD6065534F74986b9255cD2e",
+      "txHash": "0xde0f60788dcf5e127e07fe6b0b271ad705af6c6583bb376d67f5552ea62774ff",
+      "kind": "uups"
+    },
+    {
+      "address": "0x1209328a3C89fD11C73F1eA53eb3572e90119044",
+      "txHash": "0x417738aba8d5db7b106d2857ba467f588b159e7568d8f1b4fab48d16dd55513f",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xB4276dF64Fc9fB501B3CfD4C4B7F8e13Dc674548",
+      "txHash": "0xbb7ce4e770192a81063e8abc9d1e955785520dbdca9a35303b609d5215514b00",
+      "kind": "uups"
+    },
+    {
+      "address": "0xF51e5B4d486c556c1136004c6c0eE61EA8A752a8",
+      "txHash": "0xc52015409a326db85895e934d0f2e4ac2d9f01d67199427998ceff828b29a32c",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x7C54AeDB7AE45Fd016c48Ce6CA31B3A6FC064d6f",
+      "txHash": "0xf47c71da7bc58c856b342237204b0add06889a280c903d4ecf6271c9c305afb5",
+      "kind": "uups"
+    },
+    {
+      "address": "0x05c2976AC8C4694a5c38cDb31db7D9fa4A45914E",
+      "txHash": "0x9adf23f09851091b5495e589370dac3aca368c818a8b9a93aa789fb7190dda64",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xDC3e7B906Def9b645C6e66EBD5B43Bb5373d0D32",
+      "txHash": "0x42234a5125a59913930b934ea9cfa678ef1add3fc0d655cd65fb48583bf36112",
+      "kind": "uups"
+    },
+    {
+      "address": "0xC933c0a607D7Cb8D1ec82bB9A18CC325c951b997",
+      "txHash": "0xa8ce075846785827ba558a5d95fe10eec2c6c5e8da73f59e1598cbf278f9cb04",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xAdF3BA9A1D4f6252578B17046317247FBc76DD29",
+      "txHash": "0x933fb050bbf20c6a091d939148be08b0b46424ab79b0f85ae424eeef7a149724",
+      "kind": "uups"
+    },
+    {
+      "address": "0x1e63Ea16E8d5b9A9A820c33c346a5E69be3f8fF8",
+      "txHash": "0x73965d2d7c5de87e642b0fb785176950e2337ae4c7c065c841f1bce88bb785f3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x856284Fa16573DbbBf997D9B8bb19fAfc7D3061E",
+      "txHash": "0x87356fae6372874551a920b28119fc497ec586e1f9c91afd3c37e811ff709050",
+      "kind": "uups"
+    },
+    {
+      "address": "0x137CB8d455cdBd68CbcB390eE514edcaDA4002b2",
+      "txHash": "0x4d7ba2ce5786082bcb030d027a02301e2cf4f9fb8d5451f16bd23ca7a5fb643e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xc36b2B824ea1e882242F4f96b9215D69AAACE7eE",
+      "txHash": "0xba77365bca6af7973ce206045f2d7920517a8819c8d8ab534eb1a0af4d525ac8",
+      "kind": "uups"
+    },
+    {
+      "address": "0x0409Bd20e3f40f0FfCD69AD3cCb618F6E6603903",
+      "txHash": "0x20e3ae636056e1fb6921db248d7b505b27a7fdeeb5b2ceac875bf663fcd80c13",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x546C50Bed1b44f24Bf71e303990D1414439cf283",
+      "txHash": "0x0559fdad3b5cb9cc45ceeec111dd6d672d02b8dccc4863b9b0ed9bd2ca50f067",
+      "kind": "uups"
+    },
+    {
+      "address": "0x42934Ab0ca4C439D4b5EbD2F00d79D7C55737dd3",
+      "txHash": "0x5eda0a2a7ca8c118e7fd022267df0437c1de9d271e6e28b4b12bc3ef8ed60b51",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xD6b0DF9278331121725A51C076734339165aac82",
+      "txHash": "0x67ff212ac7cea2793d961eb0862225a83d4747bf3c638d431b6fb4eb89afbda9",
+      "kind": "uups"
+    },
+    {
+      "address": "0xC7C6791E6e7D535C012342d565D9fb1B724e324d",
+      "txHash": "0xfc1b14f81e6b20672b99774619f7b3476f57d187f89ff637aff126b5cbc5edfe",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xE9857A9bc516dC7792372a69bC9df57c3086054F",
+      "txHash": "0xb19fb50d57c2997eadade9bf3c366348d76d4be34a6ae3a261737d9c1bb62d13",
+      "kind": "uups"
+    },
+    {
+      "address": "0x75c7B0F36Ca19d3d2C805A2eB38D93c3a613b8f0",
+      "txHash": "0xa22926e1ba85e0026521968ed5b06e9c1c4e87d957cbd61220060ee4097a0a21",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9aBEC0eD830A58EfDa4495Ec5703e5B1855626e0",
+      "txHash": "0x8b567d3b5530932a694b052fc244d44b57e1ef77835c5f669b857fc1dc69074c",
+      "kind": "uups"
+    },
+    {
+      "address": "0x31D1fff7dAAaE317B8EF0Ea3695388A4fA1528e8",
+      "txHash": "0x734d6d2468f3532ce4f7d7b69c2dbdd8f6c1615720aa377ea36ab0a2bdff4b66",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xb6932354d88Ed781CF72Bf51c91562C394318d4A",
+      "txHash": "0xfbb573493cd43f4f10ad30473d3e41eb6b0d10123aaeabb22b7ed024c157e104",
+      "kind": "uups"
+    },
+    {
+      "address": "0xffa10eDDf7E1B4c3F4dDC969F5D929e9D87EF641",
+      "txHash": "0xf5703e0d2839abe46cf89c5ec1d5a9f57e80465c1bcc65a7a93472853d4a4ba5",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x5317521e8d75619c3056AE5be0442ED70Ee196EA",
+      "txHash": "0xf2ed94571905b9dc418704b10edf3069bbeb4a30e9bbce16198fbec8837280fa",
+      "kind": "uups"
+    },
+    {
+      "address": "0xE4ac286eb80A02118Db3Ff32b7c0eA03778DbDBE",
+      "txHash": "0xdc061acbe196e81a0db5738d25c220836a2c005a563bde2f5ab5474f7b7544c9",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x2994216e89870509dDE59b51783Db43E6d74758A",
+      "txHash": "0xe9c6d67a38addde300512437db91414993ccdd66ed905eb8eb77726f3155dcce",
+      "kind": "uups"
+    },
+    {
+      "address": "0x78e74d812a890bE412ff37EE8eac982D145EDf60",
+      "txHash": "0x46b3687035009f2f0f25a6a070fa6a914ffa9379d0bfa39b8c933fbaf59c808d",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x46898F16106B51ABa814e722bd9EBEb5932B7743",
+      "txHash": "0x5d322cbd4250842243a574d2e80c542db8c41f95693c2d566406daaf565e4171",
+      "kind": "uups"
+    },
+    {
+      "address": "0x5231C3230f8451c56A19Cc9a3E3c4Cab0b96567e",
+      "txHash": "0x6821b043803c4f771d09f7297d75340f65bdb31e1bfc4ce260b81eef99e023e8",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9d0DdE67fF2d7E8d25feCc410087E33d13350cC1",
+      "txHash": "0x69bb4d11e819cc9405a80aa3a30777487d6d22bdd066381c9b1294054f23b514",
+      "kind": "uups"
+    },
+    {
+      "address": "0x285afd58bbD2C6E386B56DcF45D69b04c3EF4B9E",
+      "txHash": "0x2c4a6a626bcdf7b0e38782022ab5d626684a7c5c62878fe0beb391539dc2498f",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x33Bbd0ac0Ae98a93ef5DD9144c99fBc197aEF056",
+      "txHash": "0xa161bc1405c4fe58854bbda3cc803bf939454e1d71e5a4b089423fc664aa714d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x21b434375bDfb70d1B15Aa01D7Fde19a0dea3928",
+      "txHash": "0x956a96e6770eb3366318ab4878ceaa75e055be6dce6ee2ae1f0fae2e09ef7c32",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x8e79F73d07e6CdAa63264b8652Ea5E748944dfbE",
+      "txHash": "0x47e1f21affb2ed1f78e6bf570d05845282a3ea3af2d6125acd532386d9c82204",
+      "kind": "uups"
+    },
+    {
+      "address": "0x401BE4eB9724Ce3F422A9407871f63F1af7813F7",
+      "txHash": "0x1b94c21937aa8c5920230ff482dfbc936c87c1952b4100eafbfa3df24151e4e6",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xd5fFa2271A3fddeED56B4A0E019aCE8374a7D412",
+      "txHash": "0x19e11244763dea38be3b8045de72b602ca68915676151919910792ec76b6ca58",
+      "kind": "uups"
+    },
+    {
+      "address": "0x5122d3ef93889EBBe850FbA020468464a16650d0",
+      "txHash": "0xcaa868233104c81a9a1ef701ee36679e900ad4c6ed9bb6c4cba975e4eba5b6ee",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x3B8D70cAFA1C0032Bb89239EaC6a27F8D412D230",
+      "txHash": "0x2a3132743e49c918e1cc1d7e4cf53fca25b5e4e054fb33b443b964e6246f825f",
+      "kind": "uups"
+    },
+    {
+      "address": "0xa13771335385E782522dF2185be80B7a9783807E",
+      "txHash": "0x1fcb6dcbde7962d26b4b0ee2d4461799cc46535c3e9bf33b877ac09d3e83b675",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xc1e29547060e7b52B88010b6154cd2BD89483CDF",
+      "txHash": "0x9ca89c48b2d3c88a03566ff084e7c7978a6fe969132704f51e2762d18ab7eee8",
+      "kind": "uups"
+    },
+    {
+      "address": "0x02c532B7ab4a7eF0afE267b58EDac5112ef26543",
+      "txHash": "0x058d9ef3e481be32d01e779f465ad786b211f05f736be7cc150982bfb31cb428",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xd71d08667aB2A6C62216229cF4FCAF0cef60FD9b",
+      "txHash": "0x4aadf0c6e5897a8320e61c567187b1c1d0c7f5fa49812b97ee9eecf60581365f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x161B8158790aa402d4E413680fFBa55897C6b015",
+      "txHash": "0x889016d9e82b5577d310700e866e4e8ca843aad7bc3de2519bd33296f3b75081",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x3A4D5CE885679E4C70E325d93e85883b0aaA6F76",
+      "txHash": "0x3913c181ce44bc2890929665eb00a14affddf8197b2afdf943f639f60404a849",
+      "kind": "uups"
+    },
+    {
+      "address": "0x61372FDf2C88fee1DB71fb7A58652E54b0288EeE",
+      "txHash": "0x9b3275a798a092af41cee933ebffeb2b75e28b9d8d10105fd1b0de9192becae9",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x3D24Ab26B7804BcD50B2f986472fa8C400d227b8",
+      "txHash": "0x478ed7a7edcac12041c4ce3f7105be49124563323f86c17b9b1370796c01e34b",
+      "kind": "uups"
+    },
+    {
+      "address": "0xBDeb54C17836A878534dC6daB3e8B2F8E9a09A63",
+      "txHash": "0x21498eec3c29e56c3d8e795483fc333359f6c7116411063a087e0948f2fa0c52",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x3725394D0b9EC4B6F7590BEEE3A15F47854DCD73",
+      "txHash": "0x461d4354e55ceb7ba70ee727711bdb6cc36e4760644373ca8354daf9729dfb31",
+      "kind": "uups"
+    },
+    {
+      "address": "0xcCD5E72508f857372c3FAB9Ae0F4e0c45ac55628",
+      "txHash": "0x3f556f296ae3b1360e72391b57d19b4c91b8ed9dd8cb2a8deb9f741f8f2407a6",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9AE3931826224f2D9F39fA01CEB34D49C9bBd8a5",
+      "txHash": "0x5e302a32a3873fb51d34ef8a0646ff2f5c2ee1fbd5b0b45cf8c1e0429892fc7a",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA2f577c9e4A9e7a97223406b07d5c38975Cfa4A8",
+      "txHash": "0xa5f19ad41a9fa18351f217c119c4f1c7482aac8d58e61e121cd2393ea6fc128b",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9e9C0Fd868627B0051Fc9079F3d19Da8264d296B",
+      "txHash": "0x7458629cdbd2e97333142d605f8f86ca5fe4ed86dd4a84cbba05abff8e5cc5ff",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA99179184fA9a0F7af65B72Cd9D3A310AB21991E",
+      "txHash": "0x316e94b94848ce5fe709533a6dd19d72fb84fdbeb1c53d824962c670dbfc61dd",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x2720EedbC979256112445d6AA1ADAc4F77c780b7",
+      "txHash": "0xfc8762846e6bc72622717a613b191ebd2c91365be721465cf70b89a45003d1a7",
+      "kind": "uups"
+    },
+    {
+      "address": "0x50386a29F5646C079D915a922AEe9991e7446142",
+      "txHash": "0xed2b3f77b559bea8b5de9d06873f27b2f69a5da5d0bd25080133719eaba74112",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xb02B1Cad1D212453F59A79Aa440E6D9aeBd771d7",
+      "txHash": "0x471f6a0cf885a188c5ea0395f370d50c53760e7d14461155b89c07197e41bda1",
+      "kind": "uups"
+    },
+    {
+      "address": "0x839F765E568a1CeF3375f4DA9f77776ac388c6f0",
+      "txHash": "0x16783eb9e03a5140563039414958f79c9fdd130edf6cc63e976997a417d56678",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x49091E7E93375533496E706f19037EA8fe456bbf",
+      "txHash": "0x08711d4643454a70170b96936d7fc2201ff72a329b97bf65e040c12cddb9bb0d",
+      "kind": "uups"
+    },
+    {
+      "address": "0xeac5F4FeEbb7E5168E490F6e5Ec4E4562eE2f80b",
+      "txHash": "0x9008030fcb8ab71f882817d1a3b8424c40aba95bbb74b93e800410d36069b4ff",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xe2Bd635379109860D3CF1A7aCA036c5C84a165D6",
+      "txHash": "0xeab57c7da57c2aae2fe5687aa8bc6fecd6cfb1e7f0f051cbe74be5a2b8faa9b3",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2B2586c20369Af82E63eb115E9b8DF4ED39E810f",
+      "txHash": "0xd2a83080b352652a264364d8aed4287b08b09b3d6d15c61aab68a7037da77152",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x83B5c51ecAD71864342ceb342ce85821CA98Af3C",
+      "txHash": "0xbfe7cd479d4628e1ad7361c7b3f70f4f4117d3c7684fb9dcbe1511d2a116c524",
+      "kind": "uups"
+    },
+    {
+      "address": "0x9B61bEcc48a95f72e6a2cb0CE56c79c6877aEA5A",
+      "txHash": "0x0a9fceb6886c4c60af565072cb3bc0eeddeeb32001dba88bd5b7aa698b67e5b2",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xcF418713e0f615bcdca7a0a9c130725b89313E89",
+      "txHash": "0x2ad8ccb259a6bdecdb226d86f0aeb7aecb6a482f46c3a73feb80e01fb4a3f457",
+      "kind": "uups"
+    },
+    {
+      "address": "0xd7192f979eE9Ea98cb9CD57B459DacEc46B53B36",
+      "txHash": "0x17937e9fbf09b35bb2229fa3c77226eaac4c99a1dadffb3e5e99275f566264c1",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x12751ED4DA4B9e0117eFca7aC87033C219Dae601",
+      "txHash": "0x0e06639e48594b698b4ef82459e3bd5f5d9596c5ec8806713a8671b13b485692",
+      "kind": "uups"
+    },
+    {
+      "address": "0x0af285600C01215cF9baBba003a6068c5c265E27",
+      "txHash": "0x953d2cd97413defc90e6598788d04011386c2933e3f008dccbe290cef3a8a175",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xBDb2d82D0Ae0bED9Dc208E6d74de5a4B31d8d16D",
+      "txHash": "0xf3c3d7e848a9a9cc90a7253b84a90bf8953012a171c75d990c2ed4138e96d821",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2e6932847F79AfEA2F17F789c73A6c4a21C996F0",
+      "txHash": "0x27e03013c525744535a57adb5a6b73d8336e200e3621f8456acc552dd2bc998a",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x84336625365D20959Df44B4a6e1CCa75a01C3AEa",
+      "txHash": "0x311be62fae81627b37aa748ec895b6a6da73aeacd195bd42037e059e035e1327",
+      "kind": "uups"
+    },
+    {
+      "address": "0x694a373cd35911D1fA9DadAb468D60b04b02EaE7",
+      "txHash": "0xde7d12bd8506cd34a92249c071e258a4a41b2cdc24bc68e80298c6b9035beac3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xEE485f06758497Fd8E64784c9227bAd2923fF38E",
+      "txHash": "0x5e14e5d78dae9f20bf9e3e649acd1cb80d1414b4507106fa952ad04d780b08a6",
+      "kind": "uups"
+    },
+    {
+      "address": "0xdf925De46B04FaC6dCFc1A067D63e53EaC315f52",
+      "txHash": "0xffe06dc999987c837b3ea1fb74a7e9fe4ad3209a0119019362975755191640ac",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x0Cd865dE04d7895dD94ddC12C0D9E5F2f70AD605",
+      "txHash": "0x79a95ff57650cd9657436b67412bd15bc3b47b77ed0e278b46f6e8ebd8dde223",
+      "kind": "uups"
+    },
+    {
+      "address": "0xFAE90053695dd48006Ff2c427DC7bA93D4743D21",
+      "txHash": "0x588556bbe228dc69067da11295f4282b1d8024ad8b6daf42a33b30ac9ea074e8",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xB50fAbC3B83d82B8E2564d02401BA85273754D5d",
+      "txHash": "0x9f3c002b8c9ec600bdae638e388c37352a241e4bd1ccc679c923aef857983eab",
+      "kind": "uups"
+    },
+    {
+      "address": "0x096Ec12cF68e810045bd48C5e9B15319D7845C15",
+      "txHash": "0x9ee7062b2b64dbf4da067facf381c5e8684ac2e2ba01128ce446d30397306498",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xb3A9c6E81a3E151cef00550e74156387815faDDd",
+      "txHash": "0x5eeb98ec47992f2cc937c417cd03ec998ac95d810737ea6e2fdd4fda999f4542",
+      "kind": "uups"
+    },
+    {
+      "address": "0x43001F2C90839D6Cd792fbF70dbCd837681EccB4",
+      "txHash": "0x6c15250ce57566bb64742bf43af6c6f38e31bc386a1f41d9b88d306faed476fb",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x436400e69B6d50dbBd85F07af3Ae7Fa4f785448c",
+      "txHash": "0x36a18e254014d51b5bd4a6e9ca8bbb55ed09ee19d328d04d29ecba43bec78951",
+      "kind": "uups"
+    },
+    {
+      "address": "0x81108327AEed590a295256632120804424d83aD2",
+      "txHash": "0x92f927258bacab683cfb0ca6a9c101f3f7ede83c2b6f97f03ee3f015ff09e529",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x5a62927AA0b3F663384eacDB44836d7832EF23F3",
+      "txHash": "0x8339f773422a682476331171fb9cf93a3a7d06f51798af1a81a629f7cfad1111",
+      "kind": "uups"
+    },
+    {
+      "address": "0xe0519f852099093f637d040C534daeeE95a32B3f",
+      "txHash": "0x7750fdb9e86233720c962f20bf3f54580b1d884eee87935ed391b11c4ee9a6d1",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x39c00A20aacACE024633B35bDa3933EDFb97ac65",
+      "txHash": "0x8fba9b75e4d088ce0963de87f624feeeb89d1f6061e2ce210fcb0495fe2c7bbe",
+      "kind": "uups"
+    },
+    {
+      "address": "0x8B306DD27503d1DEdAa0036852cfA062CD3c81D5",
+      "txHash": "0xb80b7254f4a61cac9697b39422609b3a81118763a08166ace986625d073b337d",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x53B9bf8b7579b30b233D3AD4Da8C80D1331793F4",
+      "txHash": "0xb4dd287fb888f9ff759b0fafd07a4c69b9d1356b3009a0b7ecbceb1894c705b5",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb8247eFfE0bb6b74dcE8C673C470B5dfC1dED10C",
+      "txHash": "0x344658eaaf44b0764a98919ab635a59e0a15fb87f98dda9af2f414f7c694eac5",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xf5eF5f36e37885F98DA615dBc520B35A25d440a3",
+      "txHash": "0x72c51c9c854342cacdac40900ae0b85a81f2daf3ead5c79b31df120d65f9c48e",
+      "kind": "uups"
+    },
+    {
+      "address": "0x0c815bA118b072DD7B4B5a419e749727036C9721",
+      "txHash": "0x351c0e149d4987d58e3422965bef95b5ea6cf2b6b3c6ef047f637512fd758a8d",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xfBcf6c3930F1E1fbc3bD6dCbcD6Affc3C15FdcD8",
+      "txHash": "0x93d258de86d639f158b6f8a8c1592bacc6d91b5ff19fb866a436aae6f9626897",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2B60fc54a4dFfc4424d9E37E73760C73027D2B73",
+      "txHash": "0xcfd91e0202f6694d011e962541ccd07594bd80402468469ce1c4f42cd7654f28",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x1ecC522B180398517186e25a80A5AE1952525E76",
+      "txHash": "0x0da3bf062735309bb24ad99926c06538d01656cb3f121a4bacf6729b046d6feb",
+      "kind": "uups"
+    },
+    {
+      "address": "0x3E4d6f955a1fa283D90b86Ea57d77732a59e4E22",
+      "txHash": "0xfceff408612d221d2cdf1e3a715b6ed4ecd3cba788552f1dafda85c2186761af",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x99c5571a48A54BC2A699FBFb28ed962c9f9Ff415",
+      "txHash": "0x57875744fab37362562e1ee6d59e3bdf94bfdcd43d5f33627ff21278c80b7486",
+      "kind": "uups"
+    },
+    {
+      "address": "0x607dc4516EC17ABCC6bD9516136b49B34ED9f3C4",
+      "txHash": "0x432860272cc7c2c71e781324801f0315af5160322a525211fb7e66432054f1d4",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x2Ecfb2e2374173D1dDB53402f2ED81CB82f498Fb",
+      "txHash": "0x5f8bed4bdd55911b55129e6abc61f5abf229fa6f1e34f4ad5ff2b54de58fce29",
+      "kind": "uups"
+    },
+    {
+      "address": "0xd2C16552330d28a5D34593835E5626c50606C1aB",
+      "txHash": "0x998456828c92c94a34e83ce46edd382af75775a8c3b89c48b639e0673c59fe3b",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x6758B5eC1D6AB11570EE9f21D81d249a1DA7446a",
+      "txHash": "0x11f082ce79a2d13062b60b0c476f99f45bda703181d37954bc72e39033f8e5bc",
+      "kind": "uups"
+    },
+    {
+      "address": "0xE0468E79d53f9155Df3956fE85B291150244C317",
+      "txHash": "0x3b78cc46764a5ba84872d72f79c81800b7e063109e343f883760edfd5ea48509",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x561828cdf08A9A836dEff589935b2A1D0B0bEe6d",
+      "txHash": "0xaf766680acab80a75925acbd22604654782e637d8a8be4839bd4c92725f0bb8f",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA7a8CDbB37AB458d26490c9902c0e5697A5EFeD7",
+      "txHash": "0xcadb041af347045b57e1627c33474967366fb6c30764974491ce9725a4cff85b",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xE8e8f681C0E882a7667cf0DDd56D202Cd9825c42",
+      "txHash": "0xea3ea052a5427e2c2da6375f1569ee9e2fbf61c0d03009b281275ff4c69c5810",
+      "kind": "uups"
+    },
+    {
+      "address": "0xF513d1D5dA6121f0aEEDED5FC89178965CF41C78",
+      "txHash": "0xc1b24cfcde68f1f4129652a4f685a6282935e2fe549ebbda7845101e1f3bee87",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xd0460038b3F8B17Cd75A3bF09C046dE11C1FDf06",
+      "txHash": "0x979c2acc2a27d85abfdf8b3f6c0058b20dc0ee86fc784b4e7a9d1007772c640d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x12cb880091F98F9363f2C80F3db257a020e8FFa6",
+      "txHash": "0xabe2ce6a53198a4f9a9f00c1862cc5d89c9b5cf78c192c02fafec976e962361a",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xFdd73B6459381C072b81Bd1c372b9f3f54495C0D",
+      "txHash": "0xd380307e2e55c5eef2ad107cd97739d8569101cbf2f323ed343477f5ab44fb13",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb883f7578C37411509746647bDB27e00Cab7Bed9",
+      "txHash": "0x4cb2904e0b030f2febbfe71da2d7c9e4d28351b43163c0395a82b2be71fa6ba5",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xDaeAb508f9D7209107FCa3c8103A1bC38ffa117E",
+      "txHash": "0x65a3f756733ad8769a552dea0ff733e6da7fda7b6c238e290b8a03aa0b0cb995",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7ca4c30E6B46544ada2e7AA4097b890857d5A2Bc",
+      "txHash": "0xef1296b3d45bd135318a8781d85f655a53b62f0ff98773033892b82ac2170e4e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x0FDd46DDac86D8eba32da86bF75BD0c36FF0cD59",
+      "txHash": "0x5df39ce69a12349e3e24fb23df3a993f88e786359d265cfd417157060f3236fa",
+      "kind": "uups"
+    },
+    {
+      "address": "0x4268379E969c9586678076316b1b27312D760f22",
+      "txHash": "0x40a185e2c1233725a6208b9ba2914ebb843ce270b1f6f650f74cea9f560110dc",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xBdbf5AE1EED24e37408B4b41a79EFB7339106f47",
+      "txHash": "0x08ac000f87d9fefae839b22d2cc9429c9b4bd3e881f98b58be3391c67d79ea24",
+      "kind": "uups"
+    },
+    {
+      "address": "0xB6aE56faCFDd4AAA4e7133C366c636Da52fE37F3",
+      "txHash": "0xfb5ad3f47b43464f22c805272fc12b08200b5547b712bc9ede7a4451044767b3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x121975A93d86E496c6843526B4E77ae6A3855059",
+      "txHash": "0xd823ccb0e87579879a2586d660dde41dc5ef258dffb929d97f8fa9896bc3128d",
+      "kind": "uups"
+    },
+    {
+      "address": "0xe0A40B63334BF30fCaAF59Af4Dd3ea773CAd16C6",
+      "txHash": "0xdf353255f785fea91221fc706f3cbb24f9009ded6d7c2cb6a81feb79378443d3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xF9D05291151D8269Ef70F6F8582680Af48Cb2364",
+      "txHash": "0xf24480d06fb372df06f0c3dac7a7c0b1b3d2a3c0de6214d459df5ad9888eea36",
+      "kind": "uups"
+    },
+    {
+      "address": "0xc9A856898c2E39D8474BC2e880A5f827E2860B63",
+      "txHash": "0x31e5b2b9dc709edd52e330e552d12aee0b205ce7ae2e374558d40c3814e99940",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x83ae644e68fab4355c9f0B0995F077d66c7aB37E",
+      "txHash": "0xfa37fed2b77f84d859a791e43c341202b03f85dc810b356bba1f1a3845efd0af",
+      "kind": "uups"
+    },
+    {
+      "address": "0xce13f6A4a3d59d9a4c2C2cB3284819a1b9D05f4f",
+      "txHash": "0xa43b91236bd01a5740abc7ce16184ebd127817dbaf8819f96d21d5639e1226bf",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xd6d437C6aD927ED46Da2Fd3Fc07DD285B11Dd51f",
+      "txHash": "0x941efba176dc29e4ae435444d8bc29bfcaa2f1e99fac974946ce59147fcfa1c3",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7079D1FdAF161480621af158439C9dC1810c146E",
+      "txHash": "0xb113f8151dd10e57dab272945bd8bb8fb684fc07fa9d95a22e7c65a01e6c0e8c",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x5EEA20d783D058475f923C369C3AeBB9ccCE63f4",
+      "txHash": "0x3c4e19935e58c9eb1f7ccaddf1b2ae46d6cbd97dbc90a5444cc36ba577f31b71",
+      "kind": "uups"
+    },
+    {
+      "address": "0x945dD361c4b17F6A70324d4b8C698FF295797146",
+      "txHash": "0xe9b21ef5f8b00146c72d9e823d3b6db423abac3e9fe5373b77c303f3dd944e5b",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x4F39A1a245EE7e5D786f460c5f0cc828610a2338",
+      "txHash": "0x72571760a796ce5a644682548788e347017b1ceef8896626659e2980370dcc4a",
+      "kind": "uups"
+    },
+    {
+      "address": "0x9B7A5e7AD00DA2Cef718B55eA706b13277766287",
+      "txHash": "0x5d6f4577bc23d50b4c23b2ba46b0ba5fcdadb10a3ea4cb8d026604eac8da7a33",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x475902a4145cAFB654a69185065752A79B17a9BB",
+      "txHash": "0x476c22aa9c049d54aa9951702f3e44651edab23601e97e650245833378dbf958",
+      "kind": "uups"
+    },
+    {
+      "address": "0xB041e165dc585d88AB641A7Ca641611b8240D323",
+      "txHash": "0x8ec2c794033d8aa045d4d0ca0f26e10e3e0a5c25e1bf61c7326b7e0d166e8267",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xCe2fAC78342e4e46206Dd1c9796D33A03b55ab9F",
+      "txHash": "0x33441bcc8a1d5d5eec40f1da2d471cb53e64e72608c558df3fd95bcc4bff14bd",
+      "kind": "uups"
+    },
+    {
+      "address": "0xf0AA5D2FAc022fF89F67A0ECe3d7220f1DccBBe2",
+      "txHash": "0x892a0b0c97cae2de9f7d14454ffc37d84115524b9bffe4e305097e7ca989dda8",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xe5468e5a30b0f66D1B648F848cB956de9D2Cf9B8",
+      "txHash": "0xbc2580f3d537b9209685cdedb5adccfd185171d53a9328de43e00a3241cea152",
+      "kind": "uups"
+    },
+    {
+      "address": "0xdb258Bc68DCF5fC57eAE1Db3eA37F885BB403048",
+      "txHash": "0x10262030d6f9087d62ed2a05a858466ad78762975191bb210dcad2bfd6d5dd92",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xE272fb890171EA0483B863Ec75c8b011Bb535421",
+      "txHash": "0x8a36065a59d99072eb78f64dbde5e7501a0a23845895a6a2ad5c27d6adffd8ad",
+      "kind": "uups"
+    },
+    {
+      "address": "0x319C7c42b7d4e80B41CE098Cbe80529CdB94e277",
+      "txHash": "0xcec9646fa0128e212f314be563bce492d21c091d8f4da673b3c7db2b8b2bdb59",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x6d2cDB8fF9746114d6E5ad561e6CA574e64E511A",
+      "txHash": "0x75363994ef2cf4e586facaa2cbfd4755e307edeed5367a041b6407a239c42f66",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7886E4c2830F2502489084a66870BDE2e1e7E5F2",
+      "txHash": "0xe62b48478a9887dc301903ee7709af22f37a2545cea8c3d89bdc99b24b8dc65e",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x2b16072C994649e0CA08f9c97B33A80d9fc26C7e",
+      "txHash": "0xd1d96246b87ce33f17781d6ff202ed2f8aae8da58224c2ab5d6dc09c6d7679fc",
+      "kind": "uups"
+    },
+    {
+      "address": "0x104b6Ed8715f3b7e46dE3D41c3b28Acccff3235a",
+      "txHash": "0x4fd764664bc1fdc37f82b4a82baf2bdc3faf80af2e63a39a5411436ba1f1afbf",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xEDEfF2248cA802e49984564b734088A9771Dd6D5",
+      "txHash": "0x4248e1f43680b9047b261859c1c982637e123c8cba3b4f04da64e50e8c056221",
+      "kind": "uups"
+    },
+    {
+      "address": "0x17f6a4b746d0aCE04691BBA9b14557eEdE203d38",
+      "txHash": "0x8c6d104535d21197b1c396fd4195b5bf9d080f5a6b1ee1828c3154e6a8e5c920",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xd165Bec6dA71cebd8aC7101e6539a1a8e61A8F2f",
+      "txHash": "0x680854669cde11563f2762e9e2e2c9eaf5ff5f4537a181f85d917d35cc58ed3e",
+      "kind": "uups"
+    },
+    {
+      "address": "0xdAFD04Afed7ff746736B025fA274687267c049F6",
+      "txHash": "0x87321cdcaac38da2969f77f379e40cb6ed890fc272869565c9e28cd5d60078ad",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xD0Aa7eB43eDd6Edeb95c2A071E2CCf9ce083ead7",
+      "txHash": "0x5ee7d1bfe7b27ee81d5a3479e327fee754179fd2e4f3c10182c4acb9085816d7",
+      "kind": "uups"
+    },
+    {
+      "address": "0xD4bff1dC0b14516ac75128364c4616b0B1A3eF56",
+      "txHash": "0x5041e94de2c2a5e8e31e5bbdff8a3b5c9cc27d95cb22fafb726f63dc02436635",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xA6Ca89aEEc4eD272445442E2ef00fBFd3B79634A",
+      "txHash": "0x001b0b5fdd397c55585e003440523214983d70f8d4bb39608cbba3a48fc4b5ec",
+      "kind": "uups"
+    },
+    {
+      "address": "0x742d80f6f9937d8A1B043ECC64d0CAcCd7De54d2",
+      "txHash": "0x77f8bd270664329d0419c492a037c1c9d9e9b90c02f54925b1d4ebd41df96781",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x7A17860549e89eCc41a79446caABdDCd26bf4B7D",
+      "txHash": "0x1fff0cefbbd341b6c0180140ed67295919dd982d63e57abc3b0370815c31526f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x25F01039b4d69757b54402752F1D24105Cc896ea",
+      "txHash": "0xb500047fa2f6e3f47c590fe4b191532993984afce7771bb0e31eb23ccdcf5f74",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x6589DB156C19E439aF0566420C28cD64a884d4f9",
+      "txHash": "0x94af3ab4483bb76e6cc4db78c1ac4344b0136b57874558e6d6b244241505f71b",
+      "kind": "uups"
+    },
+    {
+      "address": "0x46dFc31aF1263728Df0a0F931EeF70eB612d0db2",
+      "txHash": "0x0ab34ac120ee1f2fa5712a62fb8ed9b107cd99ee417db505060a78eaec1e2e79",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x0662AB1CE077fB31f6C0A02Ce2b133C695664467",
+      "txHash": "0x11008a75e0d02f43f46b5dc8af4e66772728da420130bec7ded879197aaa5db3",
+      "kind": "uups"
+    },
+    {
+      "address": "0x6902d5b8BcE05c53fF3DCbe86705DC52c5b5b19A",
+      "txHash": "0x85d86f7b06df3851acc5c5570ac0fbb75574905d9d6734a7c278b2ed53e3d9dd",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x6683B5b93C3c5E34087F845669b874ca28D53654",
+      "txHash": "0x20ff473c12f5236996df142732215953e521a1172cf8013c83af6a7508846dc2",
+      "kind": "uups"
+    },
+    {
+      "address": "0x9E6539cd0c055a06e5b7C6bcB9ea9487cdf3941A",
+      "txHash": "0xc41041cbcb4f271f1425b54d8cfa35be8652446831ec1636a7978ee58e7894e2",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x214e05aE96F94837EB3a0d70256A2F9297F02768",
+      "txHash": "0xec9075ceda20722adcfbd73237c555c5cb53cf0d4793bac3d929c91cf94c5842",
+      "kind": "uups"
+    },
+    {
+      "address": "0x9c8a1945D0532D7e9f63C9c709b8A58090596e3E",
+      "txHash": "0xab037b374cff68b60d0860538140a0ec87aa5cf501d679eaed0dd295896c81af",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xd009aAb6Da3fD9584aC08529dD9b419DB48305eb",
+      "txHash": "0x776a785fc950082d93c8b9ac43a64807a8612884fdd7c3dfaa1de2bee67c2400",
+      "kind": "uups"
+    },
+    {
+      "address": "0xa17bacDeD4011e3f2202e88471bf049Cf5cD9b83",
+      "txHash": "0x5d758812bc4197b339854ade709a927c1e4f0715c2d87ec6ac7f90b7fb3fe284",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xc974CB7912469aFBc2838dFfeD26C824DAFe48BD",
+      "txHash": "0xf23d9d49009f6b86de8d20cbb2987a06478df29efd0155ceea88bdb1a0d874ae",
+      "kind": "uups"
+    },
+    {
+      "address": "0x312e31eE6BA2C97e1B789dA94c8c67296020A508",
+      "txHash": "0x9cf5e00d3ceb6ffa1b1674edb4361a09eacdc29b8919ae22cf741585b56284ab",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xca198330BE18707ACDb002268f53A6c18B34EECE",
+      "txHash": "0x3a68cac1bdf25b2525c3f890b2388497490ce3f67d2382f515285c93adf02a44",
+      "kind": "uups"
+    },
+    {
+      "address": "0x3c56b6B0F1feb5EC10A890665191fb79129908b6",
+      "txHash": "0x9f993837ba049c36c24c22ee1188cd4a818a4837068c3a0b18c0054affc56231",
+      "kind": "uups"
+    }
+  ],
+  "impls": {
+    "caf1486ff30970c8415650b7380e33b4ff24d4aa98aeca6d18d518a4f029dc75": {
+      "address": "0x6784e432dB7F30691a7eA86376206d355EAC570D",
+      "txHash": "0x5a7b50937f1e00f55e56528576d1471182dd148fa86bb38be77e1a70119142d2",
+      "layout": {
+        "solcVersion": "0.8.28",
+        "storage": [
+          {
+            "label": "rewardToken",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(SXOToken)4341",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:20"
+          },
+          {
+            "label": "rewardPerBlock",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:22"
+          },
+          {
+            "label": "totalPoolWeight",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_uint256",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:23"
+          },
+          {
+            "label": "isPool",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:25"
+          },
+          {
+            "label": "poolWeight",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:26"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)491_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)555_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_contract(SXOToken)4341": {
+            "label": "contract SXOToken",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "929a9eec41ff6f2b0db8c65a2c702a99b27edad1ff94c24508a40cf8563299e6": {
+      "address": "0xA893CF1C1157da16a5A80Baea86434B33F364A5c",
+      "txHash": "0xbdd9f5ba997f392b504e808c041367e23ed34fcbf358407d0071f8f4398047d4",
+      "layout": {
+        "solcVersion": "0.8.28",
+        "storage": [],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ERC20Storage)296_storage": {
+            "label": "struct ERC20Upgradeable.ERC20Storage",
+            "members": [
+              {
+                "label": "_balances",
+                "type": "t_mapping(t_address,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_allowances",
+                "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "_totalSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "_name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "_symbol",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ERC20": [
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_balances",
+              "type": "t_mapping(t_address,t_uint256)",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:33",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_allowances",
+              "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:35",
+              "offset": 0,
+              "slot": "1"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_totalSupply",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:37",
+              "offset": 0,
+              "slot": "2"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_name",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:39",
+              "offset": 0,
+              "slot": "3"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_symbol",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:40",
+              "offset": 0,
+              "slot": "4"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "50860c3279dce697856e7345c83a988b14b07a459bb8a865ccf0676711db7a97": {
+      "address": "0xa963863dB68Df190b27180B210C869F2F61A250D",
+      "txHash": "0xf9997cf97e808585d48df8178044801922aaa6a07369f79d3b2fdecb6899cee5",
+      "layout": {
+        "solcVersion": "0.8.28",
+        "storage": [],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ERC20Storage)296_storage": {
+            "label": "struct ERC20Upgradeable.ERC20Storage",
+            "members": [
+              {
+                "label": "_balances",
+                "type": "t_mapping(t_address,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_allowances",
+                "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "_totalSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "_name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "_symbol",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ERC20": [
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_balances",
+              "type": "t_mapping(t_address,t_uint256)",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:33",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_allowances",
+              "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:35",
+              "offset": 0,
+              "slot": "1"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_totalSupply",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:37",
+              "offset": 0,
+              "slot": "2"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_name",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:39",
+              "offset": 0,
+              "slot": "3"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_symbol",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:40",
+              "offset": 0,
+              "slot": "4"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "09cf49a00709597184e8b77050393d7baf573f7798ffd6fee3c7d5e840349c52": {
+      "address": "0xf3178b2839939c93498744eEe2f3eCf1c7F74142",
+      "txHash": "0xc95627578e6511046fc361f1dec03814729e309c5d203276d065b1a0dac64599",
+      "layout": {
+        "solcVersion": "0.8.28",
+        "storage": [
+          {
+            "label": "rewardToken",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(SXOToken)4045",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:21"
+          },
+          {
+            "label": "rewardPerBlock",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:23"
+          },
+          {
+            "label": "totalPoolWeight",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_uint256",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:24"
+          },
+          {
+            "label": "isPool",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:26"
+          },
+          {
+            "label": "poolWeight",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "StakingPoolManager",
+            "src": "contracts/manager/StakingPoolManager.sol:27"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)491_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)555_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_contract(SXOToken)4045": {
+            "label": "contract SXOToken",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
